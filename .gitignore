@@ -1,0 +1,16 @@
+# Code-only repository: everything is excluded unless allowed below.
+/*
+!/.gitignore
+!/src/
+/src/*
+!/src/sim_policy_effects/
+/src/sim_policy_effects/*
+!/src/sim_policy_effects/*.py
+!/tests/
+/tests/*
+!/tests/*.py
+!/09_reproducibility/
+/09_reproducibility/*
+!/09_reproducibility/environments/
+/09_reproducibility/environments/*
+!/09_reproducibility/environments/pilot-requirements.txt
