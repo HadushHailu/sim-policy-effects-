@@ -1,6 +1,7 @@
 # Code-only repository: everything is excluded unless allowed below.
 /*
 !/.gitignore
+!/README.md
 !/src/
 /src/*
 !/src/sim_policy_effects/
