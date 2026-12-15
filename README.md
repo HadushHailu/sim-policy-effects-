@@ -2,6 +2,10 @@
 
 Research code for studying how simulator consistency corrections and numerical integration refinement affect reinforcement learning policies. The experiments separate changes in reported rewards, fixed-policy behavior, and outcomes after retraining.
 
+## Paper
+
+[Simulator Fidelity and Policy Performance in Reinforcement Learning](https://www.researchgate.net/publication/419356030_Simulator_Fidelity_and_Policy_Performance_in_Reinforcement_Learning) — available on ResearchGate.
+
 ## Experiments
 
 | Environment | Intervention or comparison | Learners |
